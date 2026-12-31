@@ -1,7 +1,18 @@
 {
   "datasets": [
     {
-      "name": "Open datasets coming soon",
+      "name": "EduAgent",
+      "description": "A public dataset for generative agents in student simulation. Check details here: https://github.com/EduAgent/EduAgent.",
+      "category": "Research data",
+      "modalities": [
+        "Documentation in preparation"
+      ],
+      "status": "Released",
+      "url": "https://github.com/EduAgent/EduAgent",
+      "license": "To be specified."
+    },
+    {
+      "name": "More open datasets coming soon",
       "description": "We are preparing documentation and access information for datasets associated with the lab's research. Please check back for releases, or contact us to ask about a specific resource.",
       "category": "Research data",
       "modalities": [
