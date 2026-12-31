@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Human Augmentation Lab at The Hong Kong Polytechnic University. Research at the intersection of AI, IoT, and human-computer interaction.">
+  <meta name="theme-color" content="#8b1e2d">
+  <title>Human Augmentation Lab | The Hong Kong Polytechnic University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="Human Augmentation Lab home">
+        <span class="brand-mark">HAL<span>+</span></span>
+        <span class="brand-copy"><strong>Human Augmentation Lab</strong><small>The Hong Kong Polytechnic University</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#research" class="nav-link">Research</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#datasets" class="nav-link">Datasets</a>
+        <a href="#contact" class="nav-link nav-contact">Contact <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+
+
+  <main id="main">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Human Augmentation Lab @ PolyU</p>
+        <h1>Augmenting human capabilities <br> <em>with AI.</em></h1>
+        <p class="hero-lead">We leverage data-driven technologies to augment human capabilities, address societal challenges, and advance scientific discovery.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#research">Explore our research <span>↗</span></a>
+          <a class="button button-quiet" href="#team">Meet the team <span>→</span></a>
+        </div>
+        <div class="hero-meta"><span class="status-dot"></span> Department of Computing <span class="meta-divider">/</span> Hong Kong</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration of human and artificial intelligence working together">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-core"><span>H</span><i>+</i></div>
+        <div class="art-node node-a"><b>AI</b><small>Intelligence</small></div>
+        <div class="art-node node-b"><b>IoT</b><small>Sensing</small></div>
+        <div class="art-node node-c"><b>HCI</b><small>Interaction</small></div>
+        <div class="art-caption">Human-centered<br>intelligent systems</div>
+      </div>
+    </section>
+
+    <section class="intro-band">
+      <div class="section-shell intro-grid">
+        <p class="eyebrow">Our vision</p>
+        <div><h2>Technology should not simply replace people. <span>It should amplify what people can do.</span></h2>
+          <p>At the intersection of artificial intelligence, the Internet of Things, and human-computer interaction, we study how intelligent technologies can understand people, adapt to their needs, and support meaningful outcomes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="research">
+      <div class="section-heading">
+        <div><p class="eyebrow">What we work on</p><h2>Research directions<span class="heading-period">.</span></h2></div>
+        <p class="section-subtitle">Explore our four connected directions and the publications associated with each area.</p>
+      </div>
+      <div class="research-layout">
+        <div class="research-list" id="research-list" role="tablist" aria-label="Research directions">
+          <button class="research-tab selected" role="tab" aria-selected="true" data-direction="integration"><span class="research-number">01</span><span class="research-tab-copy"><strong>Human-AI Integration System</strong><small>Intelligent systems that augment human capabilities</small></span><span class="tab-arrow">↗</span></button>
+          <button class="research-tab" role="tab" aria-selected="false" data-direction="alignment"><span class="research-number">02</span><span class="research-tab-copy"><strong>Human-AI Alignment</strong><small>Modeling and understanding human cognition</small></span><span class="tab-arrow">↗</span></button>
+          <button class="research-tab" role="tab" aria-selected="false" data-direction="health"><span class="research-number">03</span><span class="research-tab-copy"><strong>AIoT for Health</strong><small>Intelligent sensing and health monitoring</small></span><span class="tab-arrow">↗</span></button>
+          <button class="research-tab" role="tab" aria-selected="false" data-direction="science"><span class="research-number">04</span><span class="research-tab-copy"><strong>AI for Science of Science</strong><small>Data-driven scientific discovery</small></span><span class="tab-arrow">↗</span></button>
+        </div>
+        <div class="research-detail" id="research-detail" role="tabpanel" aria-live="polite">
+          <div class="detail-topline"><span class="detail-kicker">SELECTED PUBLICATIONS</span><span class="detail-count" id="publication-count"></span></div>
+          <h3 id="direction-title">Human-AI Integration System</h3>
+          <p id="direction-description" class="detail-description"></p>
+          <div id="publication-list" class="publication-list"></div>
+          <p class="detail-note">Publication assignments are curated by research theme and may overlap across directions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section" id="team">
+      <div class="section-shell section-block">
+        <div class="section-heading">
+          <div><p class="eyebrow">The people behind the work</p><h2>Our team<span class="heading-period">.</span></h2></div>
+          <p class="section-subtitle">A multidisciplinary community working across AI, computing, engineering, and human-centered research.</p>
+        </div>
+        <div id="team-content"></div>
+        <div class="join-banner"><div><p class="eyebrow">Work with us</p><h3>Curious about augmenting human capabilities?</h3><h4>We welcome motivated researchers and students from diverse backgrounds.</h4><h4><em>I provide weekly 1:1 meeting to advise each PhD/Msc/Mphil/intern student individually.</em></h4></div><a class="button button-primary" href="mailto:songlin.xu@polyu.edu.hk?subject=Human%20Augmentation%20Lab%20Inquiry">Get in touch <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="datasets">
+      <div class="section-heading">
+        <div><p class="eyebrow">Open science</p><h2>Datasets & resources<span class="heading-period">.</span></h2></div>
+        <p class="section-subtitle">Explore research datasets, supporting materials, and reproducible resources released by the lab.</p>
+      </div>
+      <div class="dataset-toolbar"><p id="dataset-summary">Browse our open research resources.</p><label class="search-box"><span>⌕</span><input id="dataset-search" type="search" placeholder="Search datasets..." aria-label="Search datasets"></label></div>
+      <div id="dataset-grid" class="dataset-grid"></div>
+      <div class="dataset-callout"><span class="callout-icon">↗</span><div><strong>Looking for a dataset or want to collaborate?</strong><p>Contact the lab for questions about access, documentation, or research collaboration.</p></div><a href="mailto:songlin.xu@polyu.edu.hk?subject=Dataset%20Inquiry">Contact us <span>→</span></a></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-shell contact-grid">
+        <div><p class="eyebrow">Connect with us</p><h2>Let's build what<br><em>comes next.</em></h2></div>
+        <div class="contact-details"><p>Human Augmentation Lab<br>Department of Computing<br>The Hong Kong Polytechnic University<br>Hong Kong</p><a class="contact-email" href="mailto:songlin.xu@polyu.edu.hk">songlin.xu@polyu.edu.hk ↗</a><div class="contact-links"><a href="https://github.com/human-augmentation-lab" target="_blank" rel="noopener">GitHub ↗</a><a href="https://songlinxu.com/" target="_blank" rel="noopener">PI Website ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="section-shell footer-inner"><a class="footer-brand" href="#home">HA<span>+</span> Human Augmentation Lab</a><span>© <span id="year"></span> Human Augmentation Lab · The Hong Kong Polytechnic University</span><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+</body>
+</html>

@@ -1,0 +1,130 @@
+{
+  "directions": [
+    {
+      "id": "integration",
+      "title": "Human-AI Integration System",
+      "description": "We design and study interactive AI systems that augment human creativity, learning (AI for Education), health (AI for Health), and research (AI for Scientists). Our work explores how intelligent agents and feedback can become useful collaborators in human activities.",
+      "publications": [
+        {
+          "title": "What Do Learners Know When They Swipe Away? Exploring the Effects of Video Style in Freely Swipeable Educational Shorts",
+          "authors": "Jiongning Lian, Yutong Mei, Zackary P. T. Sin, Ho Ting CHEUNG, Ou Yang, Henry Been-Lirn Duh, Qing Li, Songlin Xu",
+          "venue": "ACM CHI 2027",
+          "year": "2027",
+          "url": "/"
+        },
+        {
+          "title": "Unveiling the Capabilities of Large Language Models in Simulating Student Behavioral Dynamics and Supporting Peer Feedback to Augment Task Performance",
+          "authors": "Songlin Xu, Xinyu Zhang",
+          "venue": "ACM CHI 2026",
+          "year": "2026",
+          "url": "https://scholar.google.com/scholar?q=Unveiling+the+Capabilities+of+Large+Language+Models+in+Simulating+Student+Behavioral+Dynamics"
+        },
+        {
+          "title": "TutorLoop: Regulating Student Learning Behaviors via Sensor-in-the-Loop Generative Feedback",
+          "authors": "Songlin Xu, Xinyu Zhang",
+          "venue": "arXiv 2026",
+          "year": "2026",
+          "url": "https://arxiv.org/abs/2610.09400"
+        },
+        {
+          "title": "Classroom Simulacra: Building Contextual Student Generative Agents in Online Education for Learning Behavioral Simulation",
+          "authors": "Songlin Xu, Hao-Ning Wen, Hongyi Pan, Dallas Dominguez, Dongyin Hu, Xinyu Zhang",
+          "venue": "ACM CHI 2025",
+          "year": "2025",
+          "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713773"
+        },
+        {
+          "title": "PeerEdu: Bootstrapping Online Learning Behaviors via Asynchronous Area of Interest Sharing from Peer Gaze",
+          "authors": "Songlin Xu, Dongyin Hu, Ru Wang, Xinyu Zhang",
+          "venue": "ACM CHI 2025",
+          "year": "2025",
+          "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713480"
+        },
+        {
+          "title": "Augmenting Human Cognition with an AI-Mediated Intelligent Visual Feedback",
+          "authors": "Songlin Xu, Xinyu Zhang",
+          "venue": "ACM CHI 2023",
+          "year": "2023",
+          "url": "https://dl.acm.org/doi/full/10.1145/3544548.3580905"
+        }
+      ]
+    },
+    {
+      "id": "alignment",
+      "title": "Human-AI Alignment",
+      "description": "We investigate how AI models can represent, predict, and explain human cognition and behavior. This direction studies behavioral dynamics, cognitive responses, and alignment between computational models and real human processes.",
+      "publications": [
+        {
+          "title": "CogReact: A Reinforced Framework to Model Human Cognitive Reaction Modulated by Dynamic Intervention",
+          "authors": "Songlin Xu, Xinyu Zhang",
+          "venue": "ICML 2025",
+          "year": "2025",
+          "url": "https://proceedings.mlr.press/v267/xu25aj.html"
+        },
+        {
+          "title": "EduAgent: Generative Student Agents in Learning",
+          "authors": "Songlin Xu, Xinyu Zhang, Lianhui Qin",
+          "venue": "arXiv preprint",
+          "year": "2024",
+          "url": "https://scholar.google.com/scholar?q=EduAgent+Generative+Student+Agents+in+Learning"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "AIoT for Health",
+      "description": "We explore AI-augmented Internet of Things systems and foundation models for sensing, health monitoring, and health-related applications. This work connects multimodal sensor data with intelligent and context-aware inference.",
+      "publications": [
+        {
+          "title": "Learning What to Read: Query-Guided Refinement for Frozen EEG Foundation Models",
+          "authors": "Zhenghuang Wu, Songlin Xu",
+          "venue": "AAAI 2027",
+          "year": "2027",
+          "url": "/"
+        },
+        {
+          "title": "Physical activities enable scalable foundation modelling for broad-spectrum health prediction",
+          "authors": "Zhenghuang Wu, Yuyao Zhu, Songlin Xu",
+          "venue": "In Submission",
+          "year": "2027",
+          "url": "https://arxiv.org/abs/2607.06954"
+        },
+        {
+          "title": "TeethTap: Recognizing Discrete Teeth Gestures Using Motion and Acoustic Sensing on an Earpiece",
+          "authors": "Wei Sun, Franklin Mingzhe Li, Benjamin Steeper, Songlin Xu, Feng Tian, Cheng Zhang",
+          "venue": "ACM IUI 2021",
+          "year": "2021",
+          "url": "https://scholar.google.com/scholar?q=TeethTap+Recognizing+Discrete+Teeth+Gestures"
+        },
+        {
+          "title": "FingerTrak: Continuous 3D Hand Pose Tracking by Deep Learning Hand Silhouettes Captured by Miniature Thermal Cameras on Wrist",
+          "authors": "Fang Hu, Peng He, Songlin Xu, Yin Li, Cheng Zhang",
+          "venue": "IMWUT 2020",
+          "year": "2020",
+          "url": "https://scholar.google.com/scholar?q=FingerTrak+Continuous+3D+Hand+Pose+Tracking"
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "title": "AI for Science of Science",
+      "description": "We develop data-driven approaches to understand scientific work, support scientific discovery, and address broader societal challenges. This direction explores how AI and data science can help generate, evaluate, and connect knowledge.",
+      "publications": [
+        {
+          "title": "Large language models exhibit systematic misestimation in national scale disaster vulnerability assessment",
+          "authors": "Ying Chen, Haoran Yuan, Songlin Xu, Xuchao Yang",
+          "venue": "Major revision in npj Nature Hazards",
+          "year": "2026",
+          "url": "/"
+        },
+        {
+          "title": "Post-training makes large language models less human-like",
+          "authors": "Binz et al.",
+          "venue": "arXiv 2026",
+          "year": "2026",
+          "url": "https://arxiv.org/abs/2605.07632"
+        }
+      ]
+    }
+  ]
+}

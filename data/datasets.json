@@ -1,0 +1,15 @@
+{
+  "datasets": [
+    {
+      "name": "Open datasets coming soon",
+      "description": "We are preparing documentation and access information for datasets associated with the lab's research. Please check back for releases, or contact us to ask about a specific resource.",
+      "category": "Research data",
+      "modalities": [
+        "Documentation in preparation"
+      ],
+      "status": "Coming soon",
+      "url": "",
+      "license": "To be specified"
+    }
+  ]
+}

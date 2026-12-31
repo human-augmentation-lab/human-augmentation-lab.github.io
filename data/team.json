@@ -1,0 +1,139 @@
+{
+  "groups": [
+    {
+      "title": "Principal Investigator",
+      "members": [
+        {
+          "name": "Songlin Xu",
+          "role": "Assistant Professor · Department of Computing, PolyU",
+          "focus": "Human-AI interaction · AI · IoT"
+        }
+      ]
+    },
+    {
+      "title": "PhD Students",
+      "members": [
+        {
+          "name": "Jun Lei",
+          "role": "PhD student (starting 2027/1)",
+          "focus": "AI for Science of Science"
+        }
+      ]
+    },
+    {
+      "title": "MPhil / MSc Students",
+      "members": [
+        {
+          "name": "Xinghua Chang",
+          "role": "MSc · Hong Kong Polytechnic University",
+          "focus": "AI for Science of Science"
+        }
+      ]
+    },
+    {
+      "title": "Student Interns, Visiting Scholars & Collaborators",
+      "members": [
+        {
+          "name": "Zhe Chen",
+          "role": "Mphil · Imperial College London",
+          "focus": "Human Augmentation IoT System"
+        },
+        {
+          "name": "Yichi Zhang",
+          "role": "MSc · University of Warwick",
+          "focus": "AI for Science of Science"
+        },
+        {
+          "name": "Lingxiao Chen",
+          "role": "MSc · Columbia University",
+          "focus": "AI for Science of Science"
+        },
+        {
+          "name": "Zihao Yi",
+          "role": "BSc · Beijing Normal-Hong Kong Baptist University",
+          "focus": "AI for Science of Science"
+        },
+        {
+          "name": "Haoyu Wang",
+          "role": "BSc · University of Electronic Science and Technology of China",
+          "focus": "AI for Climate Science"
+        },
+        {
+          "name": "Haochen Wang",
+          "role": "BSc · Dalian University of Technology",
+          "focus": "AI for Climate Science"
+        },
+        {
+          "name": "Liufu Wei",
+          "role": "BSc · Zhengzhou University",
+          "focus": "AIoT Foundation Models"
+        },
+        {
+          "name": "Yuyang Chen",
+          "role": "BSc · Sichuan University",
+          "focus": "AI for Science of Science"
+        },
+        {
+          "name": "Yingjie Ma",
+          "role": "MPhil · Northeastern University",
+          "focus": "AIoT Foundation Model for Health"
+        },
+        {
+          "name": "Fangzhou Wang",
+          "role": "MPhil · Xi’an Jiaotong-Liverpool University",
+          "focus": "Human-AI Alignment"
+        }
+      ]
+    },
+    {
+      "title": "Postdoctoral Researchers",
+      "members": [
+        {
+          "name": "Currently Not Available for Application",
+          "role": "Prospective postdoctoral researcher",
+          "focus": "Human-AI Alignment · Neuroscience · Biomedical Engineering"
+        }
+      ]
+    },
+    {
+      "title": "Alumni & Former Mentees",
+      "members": [
+        {
+          "name": "Ying Chen",
+          "role": "PhD · Zhejiang University",
+          "focus": "Collaborator"
+        },
+        {
+          "name": "Dongyin Hu",
+          "role": "PhD · University of Pennsylvania",
+          "focus": "Collaborator"
+        },
+        {
+          "name": "Chenxi Wan",
+          "role": "PhD · Carnegie Mellon University",
+          "focus": "Intern"
+        },
+        {
+          "name": "Roland Wen",
+          "role": "Undergraduate · UC San Diego",
+          "focus": "Mentee"
+        },
+        {
+          "name": "Hongyi Pan",
+          "role": "Undergraduate · UC San Diego",
+          "focus": "Mentee"
+        },
+        {
+          "name": "Dallas Dominguez",
+          "role": "Master's · UC San Diego",
+          "focus": "Mentee"
+        },
+        {
+          "name": "Yuyao Zhu",
+          "role": "Undergraduate · USTC",
+          "focus": "Mentee"
+        }
+      ]
+    }
+  ]
+}
