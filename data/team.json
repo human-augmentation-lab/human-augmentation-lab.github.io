@@ -34,6 +34,11 @@
       "title": "Student Interns, Visiting Scholars & Collaborators",
       "members": [
         {
+          "name": "Zhenghuang Wu",
+          "role": "Mphil · Beihang University",
+          "focus": "AIoT for Health"
+        },
+        {
           "name": "Zhe Chen",
           "role": "Mphil · Imperial College London",
           "focus": "Human Augmentation IoT System"
@@ -75,12 +80,12 @@
         },
         {
           "name": "Yingjie Ma",
-          "role": "MPhil · Northeastern University",
+          "role": "Bsc · Northeastern University",
           "focus": "AIoT Foundation Model for Health"
         },
         {
           "name": "Fangzhou Wang",
-          "role": "MPhil · Xi’an Jiaotong-Liverpool University",
+          "role": "Bsc · Xi’an Jiaotong-Liverpool University",
           "focus": "Human-AI Alignment"
         }
       ]
@@ -100,37 +105,37 @@
       "members": [
         {
           "name": "Ying Chen",
-          "role": "PhD · Zhejiang University",
+          "role": "Mphil at Zhejiang University",
           "focus": "Collaborator"
         },
         {
           "name": "Dongyin Hu",
-          "role": "PhD · University of Pennsylvania",
+          "role": "Msc at UCSD (now PhD at University of Pennsylvania)",
           "focus": "Collaborator"
         },
         {
           "name": "Chenxi Wan",
-          "role": "PhD · Carnegie Mellon University",
+          "role": "Bsc at USTC (now PhD at Carnegie Mellon University)",
           "focus": "Intern"
         },
         {
           "name": "Roland Wen",
-          "role": "Undergraduate · UC San Diego",
+          "role": "Bsc at UC San Diego",
           "focus": "Mentee"
         },
         {
           "name": "Hongyi Pan",
-          "role": "Undergraduate · UC San Diego",
+          "role": "Bsc at UC San Diego",
           "focus": "Mentee"
         },
         {
           "name": "Dallas Dominguez",
-          "role": "Master's · UC San Diego",
+          "role": "Msc at UC San Diego",
           "focus": "Mentee"
         },
         {
           "name": "Yuyao Zhu",
-          "role": "Undergraduate · USTC",
+          "role": "Bsc at USTC (now Mphil at USTC)",
           "focus": "Mentee"
         }
       ]
