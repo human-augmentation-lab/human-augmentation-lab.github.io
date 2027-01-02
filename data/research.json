@@ -27,13 +27,6 @@
           "url": "https://arxiv.org/abs/2610.09400"
         },
         {
-          "title": "Classroom Simulacra: Building Contextual Student Generative Agents in Online Education for Learning Behavioral Simulation",
-          "authors": "Songlin Xu, Hao-Ning Wen, Hongyi Pan, Dallas Dominguez, Dongyin Hu, Xinyu Zhang",
-          "venue": "ACM CHI 2025",
-          "year": "2025",
-          "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713773"
-        },
-        {
           "title": "PeerEdu: Bootstrapping Online Learning Behaviors via Asynchronous Area of Interest Sharing from Peer Gaze",
           "authors": "Songlin Xu, Dongyin Hu, Ru Wang, Xinyu Zhang",
           "venue": "ACM CHI 2025",
@@ -60,6 +53,13 @@
           "venue": "ICML 2025",
           "year": "2025",
           "url": "https://proceedings.mlr.press/v267/xu25aj.html"
+        },
+        {
+          "title": "Classroom Simulacra: Building Contextual Student Generative Agents in Online Education for Learning Behavioral Simulation",
+          "authors": "Songlin Xu, Hao-Ning Wen, Hongyi Pan, Dallas Dominguez, Dongyin Hu, Xinyu Zhang",
+          "venue": "ACM CHI 2025",
+          "year": "2025",
+          "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713773"
         },
         {
           "title": "EduAgent: Generative Student Agents in Learning",
